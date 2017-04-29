@@ -1,6 +1,3 @@
-## Welcome to the cloudcomputing wiki!
-
-
 ## Branches:
 
 master : base branch
