@@ -1,12 +1,12 @@
-Welcome to the cloudcomputing wiki!
+## Welcome to the cloudcomputing wiki!
 
 
-** Branches: **
+## Branches:
 
 master : base branch
+
+dev: development branch
 
 simplechatclient: 1. assignment
 
 mysql: 2. assigment
-
-dev: development branch
